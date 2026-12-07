@@ -34,7 +34,7 @@ Run each script from this folder with `.venv` active. Numbers print to the termi
 |---|---|---|
 | `python phase1_deblur.py` | 5.1, Experiment 1: ISTA vs FISTA, wavelet deblurring | Table 2, Figure 1 |
 | `python phase2_denoise.py` | 5.2, Experiment 2a: GP, Chambolle and FGP for TV denoising | Table 3, Figure 2 |
-| `python phase2_denoise_patches.py` | 5.2: does the patch location explain FGP's accuracy gap? | FGP and GP accuracy at 8 patch locations |
+| `python phase2_denoise_patches.py` | 5.2: is FGP's accuracy gap a fluke of one noise draw or one patch? | FGP and GP accuracy over 10 noise draws and 8 patch locations (about 2 minutes) |
 | `python phase2_deblur.py` | 5.3, Experiment 2b at λ = 0.01: FISTA-TV vs MFISTA, N = 5, 10, 20 inner steps | Table 4, Figure 3 |
 | `python phase2_deblur_lambda.py` | 5.3, Experiment 2b at λ = 0.1 | Table 5, Figure 4, the 10-draw × 3-crop robustness counts, and the box-constraint check |
 | `python phase3_ct.py` | 5.4 to 5.7, Experiment 3: sparse-view CT | Tables 6 to 9, Figures 5 to 10 |
