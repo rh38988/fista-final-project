@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.11
+scikit-image>=0.22
+matplotlib>=3.8
+PyWavelets>=1.5
+h5py>=3.10
+ipykernel>=6.29
