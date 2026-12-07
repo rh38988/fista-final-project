@@ -3,8 +3,10 @@ when each iteration's TV denoising step is solved only approximately.
 
 Settings from the paper's deblurring example:
   - 64 x 64 image cut from the cameraman test image, pixels in [0, 1]
-  - Gaussian blur 9 x 9, standard deviation 4, reflexive boundary conditions
-  - Gaussian noise std 1e-2, lambda = 0.01
+  - Gaussian blur 9 x 9, standard deviation 4 (the paper applies it with MATLAB's imfilter
+    and does not state the boundary option; reflexive boundaries are used here)
+  - Gaussian noise std 1e-2; the paper uses lambda = 1e-3 (all runs agree), then
+    lambda = 0.01 (FISTA diverges); this script uses 0.01
   - inner denoising solved with N = 5, 10, 20 iterations of FGP or GP
   - first 100 outer iterations shown
   Paper claim: FISTA with inexact inner steps is erratic and can diverge;

@@ -1,16 +1,13 @@
 """Phase 2a: reproduce Beck & Teboulle (2009, IEEE TIP), TV denoising: FGP vs GP (= Chambolle).
 
 Settings from the paper's denoising examples:
-  - small example: 10 x 10 corner of the cameraman image, pixels in [0, 1],
+  - small example: 10 x 10 top-left corner of the cameraman image, pixels in [0, 1],
     Gaussian noise std 0.1, lambda = 0.1, 100 iterations, exact F* (small problem)
     Paper claim: after 100 iterations FGP is far more accurate than GP
-    (authors' book-chapter version of this example: FGP ~1e-5, GP ~10^-2.5).
-  - full example: 256 x 256 cameraman, noise std 0.1, lambda = 0.1 (see note below)
+    (paper, Section IV-C: FGP reaches ~1e-5, GP only ~10^-2.5, against an exact F* from SeDuMi).
+  - full example: 256 x 256 cameraman, noise std 0.1, lambda = 0.1
 Unconstrained (C = all images). GP in the unconstrained case is the method of Chambolle (2005);
 Chambolle's original 2004 fixed-point algorithm is included as a second baseline.
-
-Note: in the paper's PDF text the 256 x 256 example's lambda is unreadable; the next example says
-"again chosen as 0.1", so 0.1 is used here. Check this against your copy of the paper.
 """
 import time
 from pathlib import Path
